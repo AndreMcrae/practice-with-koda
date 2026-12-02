@@ -1,8 +1,8 @@
 # Practice with Koda — Java desktop edition
 
-This is the Java desktop edition of the existing HTML/CSS/JavaScript prototype. It uses Swing, Java Sound, and MIDI, with optional FlatLaf styling.
+This desktop application uses Swing, Java Sound, and MIDI, with optional FlatLaf styling.
 
-New to the project? Start with [`PROJECT_GUIDE.md`](PROJECT_GUIDE.md). It explains the classes, Java/Swing vocabulary, timer, music generator, MIDI playback, and tuner in plain language.
+New to the project? Start with [`PROJECT_GUIDE.md`](PROJECT_GUIDE.md). It explains the classes, Java/Swing vocabulary, timer, music generator, MIDI playback, and tuner.
 
 ## Open in IntelliJ IDEA
 
@@ -43,7 +43,7 @@ Melodic Dictation uses short, transposed soprano excerpts from Bach chorales BWV
 
 ## Koda Artwork
 
-The listening and timer poses were made with Codex's built-in image generation using the existing violin portrait as a reference. The prompts kept Koda's teal feathers, backward orange cap, and hoodie on a transparent background. One asked for a tilted head and a wing cupped beside the ear, with no props. The other asked for a cream kitchen timer and a thumbs-up pose, with no text.
+All of the artwork was made by Gemmini based on the reference of the Duolingo logo. 
 
 ## Microphone permission
 
