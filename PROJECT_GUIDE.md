@@ -1,19 +1,11 @@
-# Practice with Koda: beginner project guide
+# Practice with Koda Summary
 
 This document is the map of the Java project. You do **not** need to understand every line before editing it.
-
-## The only source file you should edit right now
-
-Open:
-
-`src/main/java/com/practicewithkoda/Main.java`
-
-Ignore `build/classes`. Files ending in `.class` are compiled machine-readable output. IntelliJ decompiles them for viewing, but they are not your source code.
 
 ## What happens when the program starts
 
 1. Java enters `Main.main()`.
-2. `SwingUtilities.invokeLater(...)` starts the user interface safely.
+2. `SwingUtilities.invokeLater(...)` starts the user interface.
 3. Java creates a `KodaFrame`.
 4. `KodaFrame` creates three pages: Home, Ear Training, and Tuner.
 5. `CardLayout` shows one page at a time when a navigation button is pressed.
@@ -116,18 +108,6 @@ That is useful design: the generator does not need separate notation data and au
 8. `TunerGauge` redraws the needle.
 
 Microphone work happens on a background thread. Swing updates are sent back to the EDT with `SwingUtilities.invokeLater(...)` so the interface remains safe and responsive.
-
-## Safe first edits
-
-Try these before changing algorithms:
-
-1. Change text inside quotes, such as `"Start Practice"`.
-2. Change colors near the top of `Main.java`.
-3. Add another instrument to `InstrumentPreset`.
-4. Change window size in `KodaFrame`.
-5. Change playback delay inside `MidiPlayer`.
-
-After each small edit, run the program. Small changes are easier to debug than changing several systems at once.
 
 ## Running in IntelliJ
 
