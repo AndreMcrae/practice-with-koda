@@ -137,21 +137,4 @@ After each small edit, run the program. Small changes are easier to debug than c
 
 If IntelliJ shows `Main.class` and says **Decompiled class file**, close it and reopen `Main.java` from `src`.
 
-## When this project grows
 
-The next cleanup should move each nested class into its own file. For example:
-
-```text
-com.practicewithkoda
-  Main.java
-  ui/KodaFrame.java
-  ui/HomePanel.java
-  practice/PracticeTimer.java
-  eartraining/ProgressionGenerator.java
-  eartraining/StaffPanel.java
-  audio/MidiPlayer.java
-  tuner/TunerPanel.java
-  tuner/PitchDetector.java
-```
-
-The current single-file structure is convenient for learning and initial prototyping. Separate files become more useful once multiple people are editing different features.
