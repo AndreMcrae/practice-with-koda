@@ -1,0 +1,8 @@
+/build/
+/dist/
+/target/
+/.idea/
+/*.iml
+/hs_err_pid*.log
+/replay_pid*.log
+/*.lnk
